@@ -1,14 +1,22 @@
 
-/* Improve biography readability */
-.wg-about .article-style {
+/* Biography: left-align text and improve readability */
+
+.wg-about .article-style,
+.wg-about .article-style p,
+.wg-about .bio-text,
+.wg-about p {
   text-align: left !important;
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
 }
 
-.wg-about .article-style p {
-  text-align: left !important;
+/* Give the biography more horizontal space */
+.wg-about .article-style {
+  max-width: 850px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
   line-height: 1.7;
+}
+
+/* Improve paragraph spacing */
+.wg-about .article-style p {
   margin-bottom: 1.2em;
 }
