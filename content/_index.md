@@ -219,7 +219,85 @@ sections:
     content:
       title: Publications
       text: |
-        Your publications will go here.
+        
+        ## 2026
+
+        - **Cholecystokinin input from the anterior cingulate cortex to the lateral periaqueductal gray mediates nocebo pain behavior in mice.** Poulson, S. J., Skvortsova, A., Zahra, F. T., Boorman, D. C., Karimi, S. A., Paz, L. V., Cui, W., Mandatori, A., Burek, J., Siddiqi, Z., et al. *Nature Communications*.
+
+        - **Methodological considerations for designing and conducting open-label placebo trials.** Hartmann, H., Müßgens, D., Asan, L., Skvortsova, A., Kleine-Borgmann, J., Schmidt, K., Fernandez, A., Phalip, J., Wessels, J., Valerio, M., et al. *Pain*, 167(10), 2248.
+
+        - **Evaluating virtual reality communication training in nursing and medical education: A multi-country cross-sectional study.** Saab, M. M., O'Donovan, M., Koç, İ., Kenny, J., Hrdlička, J., Wild, J., Zielina, M., Hrdličková, L., Rusinová, K., Loučka, M., et al. *Nurse Education Today*, 106985.
+
+        - **Expectation shapes hunger and craving: Placebo effects of verbal suggestion on food-related experiences.** Al-Awan, Z., Prinea, E., & Skvortsova, A. *Annals of Behavioral Medicine*, 60(1), kaag036.
+
+        - **Virtual Reality Communication Training in Health Professions Education: A Multi-Country Evaluation.** Saab, M. M., O'Donovan, M., Koç, İ., Kenny, J., Hrdlička, J., Wild, J., Zielina, M., Hrdličková, L., Rusinová, K., Loučka, M., et al. Publication details not yet available.
+
+        - **Virtual reality in communication training: Comparison of two scenarios for delivering bad news from the perspective of medical students and educators in Germany.** Klemmt, M., Krauss, S. H., Bausewein, C., Rosenbusch, J., Saab, M. M., Hartigan, I., Skvortsova, A., Van Vliet, L. M., Alves, P. J. P., Hrdlicka, J., et al. *GMS Journal for Medical Education*, 43(7), Doc98.
+
+        - **Tracking and mainstreaming replications in the social, cognitive, and behavioral sciences.** Hartmann, H., Azevedo, F., Röseler, L., Wallrich, L., Aldoh, A., Elsherif, M., Liu, M., O’Mahoney, R., Pavlović, Z., Reason, R. OSF, 2026.
+
+        ## 2025
+
+        - **Acceptability of virtual reality for training health professions students in serious illness communication: A cross-sectional study with educators.** Skvortsova, A., Stiel, S., Afshar, K., Röwer, H. A. A., Bausewein, C., Hartigan, I., Saab, M. M., Pereira, S. M., Hernández-Marrero, P., Hrdlička, J., et al. *PEC Innovation*, 7, 100411.
+
+        - **Innovations in communication training for medical and nursing students: Virtual reality communication tool for application and evaluation with key stakeholders and students (VR-TALKS)—a study protocol.** Röwer, H. A. A., Skvortsova, A., Saab, M. M., Hartigan, I., Bausewein, C., Pereira, S. M., Hernández-Marrero, P., Hrdlička, J., Rusinová, K., Loučka, M., et al. *PEC Innovation*, 100426.
+
+        - **Bestiary of questionable research practices in psychology.** Nagy, T., Hergert, J., Elsherif, M. M., Wallrich, L., Schmidt, K., Waltzer, T., Payne, J. W., Gjoneska, B., Seetahul, Y., Wang, Y. A., et al. *Advances in Methods and Practices in Psychological Science*, 8(3), 25152459251348431.
+
+        ## 2024
+
+        - **The role of self-reported and physiological stress in nocebo hyperalgesia.** Skvortsova, A., Meeuwis, S. H., Derksen, S., Kerkkänen, K., Sutter, E., Evers, A. W. M., & Veldhuijzen, D. S. *Biological Psychology*, 190, 108818.
+
+        - **The replication database: Documenting the replicability of psychological science.** Röseler, L., Kaiser, L., Doetsch, C., Klett, N., Seida, C., Schütz, A., Aczel, B., Adelina, N., Agostini, V., Alarie, S., et al. *Journal of Open Psychology Data*, 12(1), 8.
+
+        ## 2023
+
+        - **Implicit gender bias in the diagnosis and treatment of type 2 diabetes: A randomized online study.** Skvortsova, A., Meeuwis, S. H., Vos, R. C., Vos, H. M. M., van Middendorp, H., Veldhuijzen, D. S., & Evers, A. W. M. *Diabetic Medicine*, 40(8), e15087.
+
+        - **Influencing the insulin system by placebo effects in patients with diabetes type 2 and healthy controls: A randomized controlled trial.** Skvortsova, A., Veldhuijzen, D. S., van Dillen, L. F., Zech, H., Derksen, S. M. J. C., Sars, R. H., Meijer, O. C., Pijl, H., & Evers, A. W. M. *Psychosomatic Medicine*, 85(6), 551.
+
+        - **Can Expectations Affect Contagious Itch?: An Online Study on the Effects of Positive and Negative Suggestions on Auditory-induced Itch.** Meeuwis, S. H., Skvortsova, A., van Laarhoven, A. I. M., Holle, H., & Evers, A. W. M. *Acta Dermato-Venereologica*, 103.
+
+        ## 2022
+
+        - **Increasing the effectiveness of a physical activity smartphone intervention with positive suggestions: Randomized controlled trial.** Skvortsova, A., Rodrigues, T. C., de Buisonjé, D., Kowatsch, T., Santhanam, P., Veldhuijzen, D. S., van Middendorp, H., & Evers, A. *Journal of Medical Internet Research*, 24(3), e32130.
+
+        - **Olfactory exposure to late-pregnant and lactating mice causes stress-induced analgesia in male mice.** Rosen, S. F., Lima, L. V., Chen, C., Nejade, R., Zhao, M., Nemoto, W., Toprak, E., Skvortsova, A., Tansley, S. N., Zumbusch, A., et al. *Science Advances*, 8(20), eabi9366.
+
+        - **Can contagious itch be affected by positive and negative suggestions?** Meeuwis, S. H., Skvortsova, A., van Laarhoven, A. I. M., Holle, H., & Evers, A. W. M. *Experimental Dermatology*, 31(12), 1853–1862.
+
+        - **Tracking and mainstreaming replications in the social, cognitive, and behavioral sciences.** Hartmann, H., Azevedo, F., Röseler, L., Wallrich, L., Aldoh, A., Elsherif, M., Liu, M., O’Mahoney, R., Pavlović, Z., & Reason, R. OSF, 2026.
+
+        ## 2021
+
+        - **Food anticipatory hormonal responses: A systematic review of animal and human studies.** Skvortsova, A., Veldhuijzen, D. S., Kloosterman, I. E. M., Pacheco-López, G., & Evers, A. W. M. *Neuroscience & Biobehavioral Reviews*, 126, 447–464.
+
+        ## 2020
+
+        - **Effects of oxytocin on placebo and nocebo effects in a pain conditioning paradigm: A randomized controlled trial.** Skvortsova, A., Veldhuijzen, D. S., van Middendorp, H., Colloca, L., & Evers, A. W. M. *The Journal of Pain*, 21(3–4), 430–439.
+
+        - **Effects of oxytocin administration and conditioned oxytocin on brain activity: An fMRI study.** Skvortsova, A., Veldhuijzen, D. S., de Rover, M., Pacheco-López, G., Bakermans-Kranenburg, M., van IJzendoorn, M., Chavannes, N. H., van Middendorp, H., & Evers, A. W. M. *PLOS ONE*, 15(3), e0229692.
+
+        ## 2019
+
+        - **Conditioned hormonal responses: A systematic review in animals and humans.** Skvortsova, A., Veldhuijzen, D. S., Kloosterman, I. E. M., Meijer, O. C., van Middendorp, H., Pacheco-López, G., & Evers, A. W. M. *Frontiers in Neuroendocrinology*, 52, 206–218.
+
+        - **Placebo effects in the neuroendocrine system: Conditioning of the oxytocin responses.** Skvortsova, A., Veldhuijzen, D. S., Pacheco-López, G., Bakermans-Kranenburg, M., van IJzendoorn, M., Smeets, M. A. M., Wilderjans, T. F., Dahan, A., Van den Bergh, O., Chavannes, N. H., et al. *Psychosomatic Medicine*, 82(1), 47.
+
+        - **Biobehavioral and Neurobiological mechanisms of placebo effects.** Evers, A., Skvortsova, A., Meeuwis, S. H., Necka, E. A., Piedimonte, A., & Peters, M. *Psychosomatic Medicine*, 81(4), A204–A205.
+
+        ## 2018
+
+        - **Enhancing placebo effects in somatic symptoms through oxytocin.** Skvortsova, A., Veldhuijzen, D. S., van Middendorp, H., Van den Bergh, O., & Evers, A. W. M. *Psychosomatic Medicine*, 80(4), 353.
+
+        ## 2016
+
+        - **Deliberative versus intuitive psychodiagnostic decision.** Skvortsova, A., Schulte-Mecklenbeck, M., Jellema, S., Sanfey, A., Witteman, C., et al. *Psychology*, 7(12), 1438.
+
+        ## 2014
+
+        - **Examining adolescents’ well-being: How do the orientations to happiness relate to their leisure time activities?** Wagner, L., Conrad, D., Gajić, N., Kácha, O., Martinović, K., Skvortsova, A., van Doeselaar, L., & Voitenko, D. *Journal of European Psychology Students*, 5(2).
+
     design:
       columns: '1'
 #  - block: collection
