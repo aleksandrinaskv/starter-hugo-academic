@@ -134,21 +134,21 @@ sections:
           url: https://www.touchmedical.ca
     design:
       columns: '2'
-  - block: collection
-    id: posts
-    content:
-      title: Recent Posts
-      subtitle: ''
-      text: ''
+  #- block: collection
+   # id: posts
+    #content:
+     # title: Recent Posts
+      #subtitle: ''
+      #text: ''
       # Choose how many pages you would like to display (0 = all pages)
-      count: 1
+    #  count: 1
       # Filter on criteria
-      filters:
-        folders:
-          - post
-        author: ""
-        category: ""
-        tag: ""
+    #  filters:
+     #   folders:
+      #    - post
+       # author: ""
+        #category: ""
+        #tag: ""
 #        exclude_featured: false
 #        exclude_future: false
 #        exclude_past: false
