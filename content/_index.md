@@ -69,7 +69,7 @@ sections:
           location: Leiden, the Netherlands
           date_start: '2023-03-01'
           date_end: '2024-02-01'
-          description: I work as a scientific university partner of TNO (Netherlands Organisation for Applied Scientific Research) in the consortium  "Preparedness for pandemics". Additionally, I am involved in several research projects on placebo and nocebo effects. 
+          description: I worked as a scientific university partner of TNO (Netherlands Organisation for Applied Scientific Research) in the consortium  "Preparedness for pandemics". Additionally, I am involved in several research projects on placebo and nocebo effects. 
         - title: Postdoctoral Researcher
           company: McGill University, Alan Edwards Centre for Research on Pain
           company_url: 'https://www.mcgill.ca/painresearch'
@@ -125,18 +125,9 @@ sections:
           title: Project Manager
           url: 'https://forrt.org/reversals/'
         - certificate_url: 
-          date_end: ''
-          date_start: '2022-11-01'
-          description: Health & Help is a small charity organization which provides essential medical care to underserved communities in Central America. I am leading the grant writing team, searching for the applicable grats and preparing the grant applications.
-          organization: Health & Help
-          organization_url: https://www.he-he.org
-          company_logo: radboud
-          title: Grant Writer
-          url: 'https://www.he-he.org'
-        - certificate_url: 
-          date_end: ''
+          date_end: '2024-01-01'
           date_start: '2022-01-01'
-          description: Touch Medical Intelligence is a start-up creating a digital AI health assistant. I consult the company on the the scientifically proven behavioral health interventions. 
+          description: Touch Medical Intelligence is a start-up creating a digital AI health assistant. I consulted the company on the the scientifically proven behavioral health interventions. 
           organization: Touch Medical Intelligence
           organization_url: https://www.touchmedical.ca
           title: Scientific Advisor
@@ -170,15 +161,15 @@ sections:
       # Choose a layout view
 #      view: compact
 #      columns: '2'
-  - block: portfolio
-    id: projects
-    content:
-      title: Projects
-      filters:
-        folders:
-          - project
+#  - block: portfolio
+    # id: projects
+   # content:
+     # title: Projects
+    #  filters:
+   #     folders:
+  #        - project
       # Default filter index (e.g. 0 corresponds to the first `filter_button` instance below).
-      default_button_index: 0
+ #     default_button_index: 0
       # Filter toolbar (optional).
       # Add or remove as many filters (`filter_button` instances) as you like.
       # To show all items, set `tag` to "*".
@@ -195,15 +186,15 @@ sections:
       #    tag: FORRT
       #  - name: Health & Help
       #    tag: Health
-
-
-
-    design:
+#
+#
+#
+    #design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
-      columns: '1'
-      view: showcase
+   #   columns: '1'
+  #    view: showcase
       # For Showcase view, flip alternate rows?
-      flip_alt_rows: false
+     # flip_alt_rows: false
 #  - block: markdown
 #    content:
 #      title: Gallery
