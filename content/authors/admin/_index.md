@@ -3,12 +3,13 @@ title: Aleksandrina Skvortsova
 role: Assistant Professor
 bio: null
 interests:
-  - Health expectations
-  - Placebo & Nocebo effects
-  - Chronic conditions
-  - Communication
+  - Placebo and Nocebo Effects
+  - Health Expectations
+  - Psychoneuroendocrinology
+  - Conditioning and Learning
+  - Health Communication
+  - Treatment Outcomes
   - Open Science
-  - Phylantrophy
 social:
   - icon: envelope
     icon_pack: fas
@@ -34,27 +35,18 @@ social:
 organizations:
   - name: Leiden University
     url: https://www.leidenuniv.nl
-education:
-  courses:
-    - course: PhD in Artificial Intelligence
-      institution: Stanford University
-      year: 2012
-    - course: MEng in Artificial Intelligence
-      institution: Massachusetts Institute of Technology
-      year: 2009
-    - course: BSc in Artificial Intelligence
-      institution: Massachusetts Institute of Technology
-      year: 2008
 superuser: true
 status:
-  icon: 🍓
+  icon: 
 last_name: Skvortsova
 highlight_name: true
 first_name: Aleksandrina
 email: ""
 ---
-I am an Assistant Professor at the Health, Medical and Neuropsychology unit of Leiden University, the Netherlands. 
-I do experimental research on the impact of cognitions (expectations, beliefs, attitudes) on somatic health. With a focus on placebo and nocebo effects, I investigate their role in food metabolism, hunger regulation, and pain perception. Additionally, my research extends to examining how communication with healthcare professionals influences patients' health. Finally, I engage in policy research, specifically collaborating with the Netherlands Organisation for Applied Scientific Research (TNO) on pandemic preparedness of the Netherlands. 
-Moreover, I possess a strong interest in health equity and actively contribute as a part-time grant writer for Health & Help, a non-profit organization dedicated to providing essential medical care to underserved communities in Central America. I am passionate about using my skills and knowledge to advance science and make a positive impact in the world. 
+I am an Assistant Professor at the Health, Medical and Neuropsychology unit at Leiden University, the Netherlands. My research examines how psychological processes, particularly expectations, beliefs and learning, influence health and treatment outcomes.
+
+I conduct experimental and interdisciplinary research on the mechanisms underlying placebo and nocebo effects, with a particular interest in psychoneuroendocrinology, conditioning and the role of expectations in shaping physiological processes and subjective experiences. Another important focus of my work is health communication: how communication between healthcare professionals and patients, as well as health information encountered in digital and social media, shapes expectations, symptoms and treatment outcomes.
+
+Through my research, I aim to better understand the psychological and physiological mechanisms underlying these effects and explore how this knowledge can be translated into healthcare practice.
 
 {style="text-align: justify;"}
