@@ -214,29 +214,42 @@ sections:
 #    design:
 #      columns: '2'
 #      view: card
-  - block: markdown
-    id: teaching
+  - block: accomplishments
     content:
       title: Teaching
-      text: |
-        My teaching at Leiden University focuses on clinical neuropsychology, health psychology, and psychological approaches to chronic disease.
+      date_format: Jan 2006
+      items:
+        - title: Bachelor's Teaching
+          organization: Leiden University
+          date_start: '2024-02-01'
+          date_end: ''
+          description: Teaching in Clinical Neuropsychology and Health and Medical Psychology.
 
-        **Bachelor's courses**
-        - Clinical Neuropsychology
-        - Health and Medical Psychology
+        - title: Master's Teaching
+          organization: Leiden University
+          date_start: '2024-02-01'
+          date_end: ''
+          description: Teaching in Clinical Neuropsychology and Psychological Assessment and Interventions in Chronic Disease.
 
-        **Master's courses**
-        - Clinical Neuropsychology
-        - Psychological Assessment and Interventions in Chronic Disease
+        - title: Course Coordination
+          organization: Leiden University
+          date_start: '2024-02-01'
+          date_end: ''
+          description: Coordination of the Master's course Basic Therapeutic Skills.
 
-        **Course coordination**
-        - Basic Therapeutic Skills (Master's course)
+        - title: Professional Education
+          organization: Leiden University
+          date_start: '2024-02-01'
+          date_end: ''
+          description: Developing training programmes for healthcare professionals to optimise placebo effects and minimise nocebo effects in clinical practice.
 
-        **Professional education**
-        I contribute to the development of training programmes for healthcare professionals, focusing on how to optimise placebo effects and minimise nocebo effects in clinical practice.
-
-        **Student supervision**
-        I supervise Bachelor's, Master's, and PhD students on research topics related to health psychology, placebo and nocebo effects, psychoneuroendocrinology, and health communication.
+        - title: Student Supervision
+          organization: Leiden University
+          date_start: '2024-02-01'
+          date_end: ''
+          description: Supervision of Bachelor's, Master's, and PhD students.
+    design:
+      columns: '2'
     
     design:
       columns: '1'
