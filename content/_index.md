@@ -219,7 +219,26 @@ sections:
     content:
       title: Teaching
       text: |
-        Your teaching text will go here.
+              text: |
+        My teaching at Leiden University focuses on clinical neuropsychology, health psychology, and psychological approaches to chronic disease.
+
+        **Bachelor's courses**
+        - Clinical Neuropsychology
+        - Health and Medical Psychology
+
+        **Master's courses**
+        - Clinical Neuropsychology
+        - Psychological Assessment and Interventions in Chronic Disease
+
+        **Course coordination**
+        - Basic Therapeutic Skills (Master's course)
+
+        **Professional education**
+        I contribute to the development of training programmes for healthcare professionals, focusing on how to optimise placebo effects and minimise nocebo effects in clinical practice.
+
+        **Student supervision**
+        I supervise Bachelor's, Master's, and PhD students on research topics related to health psychology, placebo and nocebo effects, psychoneuroendocrinology, and health communication.
+    
     design:
       columns: '1'
   - block: markdown
