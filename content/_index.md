@@ -219,7 +219,6 @@ sections:
     content:
       title: Teaching
       text: |
-              text: |
         My teaching at Leiden University focuses on clinical neuropsychology, health psychology, and psychological approaches to chronic disease.
 
         **Bachelor's courses**
