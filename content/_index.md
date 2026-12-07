@@ -215,6 +215,14 @@ sections:
 #      columns: '2'
 #      view: card
   - block: markdown
+    id: teaching
+    content:
+      title: Teaching
+      text: |
+        Your teaching text will go here.
+    design:
+      columns: '1'
+  - block: markdown
     id: publications
     content:
       title: Publications
