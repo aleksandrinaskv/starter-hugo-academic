@@ -250,7 +250,79 @@ sections:
           description: Supervision of Bachelor's, Master's, and PhD students.
     design:
       columns: '2'
-    
+      - block: accomplishments
+    content:
+      title: Grants & Awards
+      date_format: '2006'
+      items:
+        - title: Early Career Award
+          organization: Society for Interdisciplinary Placebo Studies
+          date_start: '2025-01-01'
+          date_end: ''
+          description: Award recognising contributions to interdisciplinary placebo research.
+
+        - title: Research Grant (€35,000)
+          organization: Leiden University Fund
+          date_start: '2024-01-01'
+          date_end: ''
+          description: Funding for the project "Mind Over Meal: Unraveling placebo effects on hunger, food-related brain activity and food choice in normal-weight individuals and overweight individuals seeking to lose weight".
+
+        - title: Travel Grant (CAD 1,000)
+          organization: Quebec Pain Research Network
+          date_start: '2022-01-01'
+          date_end: ''
+          description: Travel support to attend the Neuroscience 2022 conference in San Diego, USA.
+
+        - title: Travel Grant (USD 800)
+          organization: International Association for the Study of Pain
+          date_start: '2022-01-01'
+          date_end: ''
+          description: Travel support to attend the 2022 World Congress on Pain in Toronto, Canada.
+
+        - title: Rubicon Fellowship (€120,000)
+          organization: Dutch Research Council (NWO)
+          date_start: '2020-01-01'
+          date_end: ''
+          description: Individual research fellowship supporting two years of research at McGill University, Canada. Project: "How stress affects our pain memory: the effects of cortisol on conditioned hyperalgesia".
+
+        - title: Best Article of the Year Award
+          organization: Health, Medical and Neuropsychology Unit, Leiden University
+          date_start: '2019-01-01'
+          date_end: ''
+          description: Award for the article "Placebo effects in the neuroendocrine system: learned oxytocin responses".
+
+        - title: Research Grant
+          organization: Dutch Diabetes Research Foundation
+          date_start: '2019-01-01'
+          date_end: ''
+          description: Project "Knowledge Exploration: Gender-, sex differences and diabetes". PI: A.M.W. Evers. Contributed to the grant application and proposal development and subsequently conducted the proposed research as a postdoctoral researcher.
+
+        - title: Research Grant
+          organization: ZonMw and Dutch Diabetes Research Foundation
+          date_start: '2018-01-01'
+          date_end: ''
+          description: Project "Conditioning of insulin responses: A high-risk, high-gain intervention for type 2 diabetes". PIs: A.M.W. Evers and H. Pijl. Contributed to the grant application and proposal development; subsequently coordinated and led the clinical trial as a postdoctoral researcher.
+
+        - title: Best Poster Award
+          organization: European Society for Cognitive and Affective Neuroscience
+          date_start: '2018-01-01'
+          date_end: ''
+          description: Award at the 4th International Conference of the European Society for Cognitive and Affective Neuroscience.
+
+        - title: APS Young Scholar Scholarship Award (USD 400)
+          organization: American Psychosomatic Society
+          date_start: '2017-01-01'
+          date_end: ''
+          description: Scholarship supporting attendance at the 76th Annual Scientific Meeting in Louisville, Kentucky, USA.
+
+        - title: Research Scholarship (€3,000)
+          organization: Honors Academy, Radboud University
+          date_start: '2014-01-01'
+          date_end: ''
+          description: Scholarship supporting an international research project at the Center for Anxiety and Related Disorders, Boston University, USA.
+    design:
+      columns: '2'
+
     design:
       columns: '1'
   - block: markdown
